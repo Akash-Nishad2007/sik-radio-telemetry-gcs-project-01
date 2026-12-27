@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.swp
+*~
+
+# Keep curated logs inside data/, ignore scratch runs created in repo root
+/log_*.csv
+/walk_*.csv
+/walk_*.png
+/range.csv
