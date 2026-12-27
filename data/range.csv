@@ -1,0 +1,3 @@
+label,samples,rssi_dbm,noise_dbm,remrssi_dbm,remnoise_dbm
+1m,30,-58.7,-98.5,-61.2,-114.6
+5m,30,-66.4,-98.1,-68.7,-114.5
